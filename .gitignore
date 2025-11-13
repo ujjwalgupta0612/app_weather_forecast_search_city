@@ -1,4 +1,10 @@
+<<<<<<< HEAD
 node_modules
 dist
 .env
+=======
+node_modules
+dist
+.env
+>>>>>>> d4661915657f988fdf2c0ff893510e13533c239e
 .DS_Store

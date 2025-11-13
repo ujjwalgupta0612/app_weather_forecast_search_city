@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react'
-import SearchBar from './components/SearchBar'
+import SearchBar from './components/WeatherSearchBar'
 import WeatherCard from './components/WeatherCard'
-import Forecast from './components/Forecast'
+import Forecast from './components/WeatherForecast'
 
 function App() {
     const [query, setQuery] = useState('')
